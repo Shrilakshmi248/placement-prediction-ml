@@ -75,9 +75,8 @@ Placement Prediction: Placed
 programming 85, communication 75.)
 
 ## Future Improvements
-- Compare with other models such as Random Forest
+- Compare with other models
 - Cross-validation and hyperparameter tuning
 - Web interface using Streamlit or Flask
 
-## Author
-Shrilakshmi, B.E. Electronics and Telecommunication Engineering, SPPU, Pune
+
